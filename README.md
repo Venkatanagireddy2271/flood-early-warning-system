@@ -52,6 +52,7 @@ We engineered a **2-tier hybrid early warning system** combining real-time satel
 ---
 
 ## ⚡ How to Run Locally
+To run: https://shiny-palmier-167dec.netlify.app
 
 1. Clone or download this repository:
    ```bash
